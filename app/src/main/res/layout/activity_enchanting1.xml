@@ -1,0 +1,154 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".EnchantingActivity1">
+
+    <ImageView
+        android:id="@+id/background_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitCenter"
+        android:src="@drawable/enchanting_grid"
+        android:contentDescription="Enchanting Background" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center">
+
+
+        <ImageButton
+            android:id="@+id/item_slot_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="46dp"
+            android:layout_marginTop="228dp"
+            android:layout_marginEnd="626dp"
+            android:layout_marginBottom="111dp"
+            android:background="@android:color/transparent"
+            android:scaleType="fitCenter"
+            android:src="@drawable/crafting_gui" />
+
+        <FrameLayout
+            android:id="@+id/item_list_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@android:color/transparent"
+            android:padding="0dp"
+            android:visibility="invisible">
+
+            <ImageView
+                android:id="@+id/imageView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:scaleType="fitCenter"
+                android:src="@drawable/inven" />
+
+            <GridLayout
+                android:id="@+id/item_button_layout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:columnCount="9"
+                android:orientation="horizontal"
+                android:paddingLeft="6dp"
+                android:paddingTop="6dp"
+                android:paddingRight="6dp"
+                android:paddingBottom="6dp">
+
+                <ImageButton
+                    android:id="@+id/item_btn_0"
+                    style="@style/InventorySlotButton"
+                    android:layout_margin="5dp"
+                    android:src="@drawable/axe" />
+
+                <ImageButton
+                    android:id="@+id/item_btn_1"
+                    style="@style/InventorySlotButton"
+                    android:layout_margin="5dp"
+                    android:src="@drawable/boots" />
+
+                <ImageButton
+                    android:id="@+id/item_btn_2"
+                    style="@style/InventorySlotButton"
+                    android:layout_width="65dp"
+                    android:layout_row="0"
+                    android:layout_column="2"
+                    android:layout_margin="6dp"
+                    android:src="@drawable/bow" />
+
+                <ImageButton
+                    android:id="@+id/item_btn_3"
+                    style="@style/InventorySlotButton"
+                    android:layout_width="63dp"
+                    android:layout_margin="5dp"
+                    android:src="@drawable/boots" />
+
+                <ImageButton
+                    android:id="@+id/item_btn_4"
+                    style="@style/InventorySlotButton"
+                    android:layout_width="67dp"
+                    android:layout_row="0"
+                    android:layout_column="4"
+                    android:layout_margin="1dp"
+                    android:src="@drawable/cap" />
+
+                <ImageButton
+                    android:id="@+id/item_btn_5"
+                    style="@style/InventorySlotButton"
+                    android:layout_width="68dp"
+                    android:layout_margin="1dp"
+                    android:src="@drawable/hoe" />
+
+                <ImageButton
+                    android:id="@+id/item_btn_6"
+                    style="@style/InventorySlotButton"
+                    android:layout_width="71dp"
+                    android:layout_margin="1dp"
+                    android:src="@drawable/pickaxe" />
+
+                <ImageButton
+                    android:id="@+id/item_btn_7"
+                    style="@style/InventorySlotButton"
+                    android:layout_width="68dp"
+                    android:layout_margin="1dp"
+                    android:src="@drawable/shovel" />
+
+                <ImageButton
+                    android:id="@+id/item_btn_8"
+                    style="@style/InventorySlotButton"
+                    android:layout_width="69dp"
+                    android:layout_margin="1dp"
+                    android:src="@drawable/sword" />
+
+                <ImageButton
+                    android:id="@+id/item_btn_9"
+                    style="@style/InventorySlotButton"
+                    android:layout_width="60dp"
+                    android:layout_height="63dp"
+                    android:layout_margin="1dp"
+                    android:src="@drawable/trousers" />
+
+                <ImageButton
+                    android:id="@+id/item_btn_10"
+                    style="@style/InventorySlotButton"
+                    android:layout_width="65dp"
+                    android:layout_height="63dp"
+                    android:layout_margin="1dp"
+                    android:src="@drawable/tunic" />
+            </GridLayout>
+        </FrameLayout>
+
+
+
+
+    </RelativeLayout>
+</FrameLayout>
