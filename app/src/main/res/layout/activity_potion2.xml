@@ -72,7 +72,7 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="center_vertical"
                 android:layout_marginStart="88dp"
-                android:text="포션 이름"
+                android:text="1차 재료"
                 android:textColor="#FFFFFF"
                 android:textSize="16sp" />
 
@@ -105,7 +105,7 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="center_vertical"
                 android:layout_marginStart="88dp"
-                android:text="포션 이름"
+                android:text="2차 재료"
                 android:textColor="#FFFFFF"
                 android:textSize="16sp" />
 
@@ -136,7 +136,7 @@
             android:layout_height="wrap_content"
             android:layout_gravity="center_vertical"
             android:layout_marginStart="88dp"
-            android:text="포션 이름"
+            android:text="3차 재료"
             android:textColor="#FFFFFF"
             android:textSize="16sp" />
 
@@ -167,7 +167,7 @@
             android:layout_height="wrap_content"
             android:layout_gravity="center_vertical"
             android:layout_marginStart="88dp"
-            android:text="포션 이름"
+            android:text="4차 재료"
             android:textColor="#FFFFFF"
             android:textSize="16sp" />
 

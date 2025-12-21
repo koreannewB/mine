@@ -18,7 +18,7 @@
             android:id="@+id/btn_Enchanting"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="인첸트" />
+            android:text="인첸트(기능 미추가)" />
 
         <Button
             android:id="@+id/btn_potion"
@@ -36,7 +36,7 @@
             android:id="@+id/btn_monster"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="몬스터" />
+            android:text="몬스터(기능 미추가)" />
         <Button
             android:id="@+id/btn_piglin"
             android:layout_width="match_parent"
