@@ -5,7 +5,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".PotionActivity2">
+    tools:context=".potion.PotionActivity2">
 
     <!-- ================= 작은 인벤토리 슬롯 ================= -->
     <FrameLayout
@@ -25,173 +25,156 @@
 
         <!-- 현재 선택된 포션 -->
         <ImageButton
-            android:id="@+id/potion_waterbottle"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
+            android:id="@+id/potion_image_view"
+            android:layout_width="54dp"
+            android:layout_height="64dp"
             android:layout_gravity="center"
-            android:background="@null"
+            android:backgroundTint="#00FFFFFF"
+            android:clickable="true"
+            android:focusable="true"
             android:scaleType="fitCenter"
-            android:src="@drawable/potion_waterbottle"/>
+            android:src="@drawable/potion_waterbottle" />
     </FrameLayout>
-    <!-- ================= 포션 선택 메뉴 ================= -->
-    <FrameLayout
-        android:id="@+id/potion_menu_container"
-        android:layout_width="269dp"
-        android:layout_height="228dp"
-        android:layout_marginTop="8dp"
-        android:visibility="gone"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/inventory_slot_small">
 
-        <!-- 흰 테두리 -->
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_margin="10dp"
+        tools:ignore="MissingConstraints">
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="76dp"
+            android:layout_marginVertical="10dp">
+
+            <ImageView
+                android:id="@+id/primary_materialslot"
+                android:layout_width="match_parent"
+                android:layout_height="73dp"
+                android:scaleType="fitXY"
+                app:srcCompat="@drawable/longinvenslot" />
+
+            <!-- 3️⃣ 슬롯 안 텍스트 -->
+            <ImageView
+                android:id="@+id/primary_material"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_gravity="start|center_vertical"
+                android:layout_marginStart="12dp"
+                android:src="@drawable/invenslot" />
+
+            <TextView
+                android:id="@+id/primary_material_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="88dp"
+                android:text="포션 이름"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="76dp"
+            android:layout_marginVertical="10dp">
+
+            <ImageView
+                android:id="@+id/secondary_materialslot"
+                android:layout_width="match_parent"
+                android:layout_height="73dp"
+                android:scaleType="fitXY"
+                app:srcCompat="@drawable/longinvenslot" />
+
+            <!-- 3️⃣ 슬롯 안 텍스트 -->
+            <ImageView
+                android:id="@+id/secondary_material"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_gravity="start|center_vertical"
+                android:layout_marginStart="12dp"
+                android:src="@drawable/invenslot" />
+
+            <TextView
+                android:id="@+id/secondary_material_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="88dp"
+                android:text="포션 이름"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+
+        </FrameLayout><FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:layout_marginVertical="10dp">
+
+        <!-- 3️⃣ 슬롯 안 텍스트 -->
         <ImageView
-            android:layout_width="223dp"
-            android:layout_height="164dp"
-            android:scaleType="fitCenter"
-            android:src="@drawable/longmenuinvenslot" />
+            android:id="@+id/tertiary_materialslot"
+            android:layout_width="match_parent"
+            android:layout_height="73dp"
+            android:scaleType="fitXY"
+            app:srcCompat="@drawable/longinvenslot" />
 
+        <ImageView
+            android:id="@+id/tertiary_material"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_gravity="start|center_vertical"
+            android:layout_marginStart="12dp"
+            android:src="@drawable/invenslot" />
 
-        <LinearLayout
-            android:id="@+id/potion_menu"
-            android:layout_width="209dp"
-            android:layout_height="match_parent"
-            android:orientation="vertical"
-            android:padding="12dp">
+        <TextView
+            android:id="@+id/tertiary_material_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="88dp"
+            android:text="포션 이름"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
 
-            <!-- 포션  -->
-            <!-- 기본 템플릿
-            <LinearLayout
-                android:id="@+id/item_healing"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:clickable="true"
-                android:focusable="true"
-                android:gravity="center_vertical"
-                android:orientation="horizontal"
-                android:padding="8dp">
+    </FrameLayout><FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:layout_marginVertical="10dp">
 
-                <ImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/potion_of_healing" />
+        <!-- 3️⃣ 슬롯 안 텍스트 -->
+        <ImageView
+            android:id="@+id/fo_materialslot"
+            android:layout_width="match_parent"
+            android:layout_height="73dp"
+            android:scaleType="fitXY"
+            app:srcCompat="@drawable/longinvenslot" />
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="12dp"
-                    android:text="회복 포션"
-                    android:textColor="#FFFFFF"
-                    android:textSize="16sp" />
-            </LinearLayout>
+        <ImageView
+            android:id="@+id/fo_material"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_gravity="start|center_vertical"
+            android:layout_marginStart="12dp"
+            android:src="@drawable/invenslot" />
 
+        <TextView
+            android:id="@+id/fo_material_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="88dp"
+            android:text="포션 이름"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
 
-
-
-
-            -->
-
-            <!-- 다른 포션 -->
-
-            <LinearLayout
-                android:id="@+id/item_healing"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:clickable="true"
-                android:focusable="true"
-                android:gravity="center_vertical"
-                android:orientation="horizontal"
-                android:padding="8dp">
-
-                <ImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/potion_of_healing" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="12dp"
-                    android:text="회복 포션"
-                    android:textColor="#FFFFFF"
-                    android:textSize="16sp" />
-            </LinearLayout>
-            <LinearLayout
-                android:id="@+id/item_swiftness"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:clickable="true"
-                android:focusable="true"
-                android:gravity="center_vertical"
-                android:orientation="horizontal"
-                android:padding="8dp">
-
-                <ImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/potion_of_swiftness" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="12dp"
-                    android:text="신속 포션"
-                    android:textColor="#FFFFFF"
-                    android:textSize="16sp" />
-            </LinearLayout>
-            <LinearLayout
-                android:id="@+id/item_swiftness2"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:clickable="true"
-                android:focusable="true"
-                android:gravity="center_vertical"
-                android:orientation="horizontal"
-                android:padding="8dp">
-
-                <ImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/potion_of_swiftness" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="12dp"
-                    android:text="신속 포션2"
-                    android:textColor="#FFFFFF"
-                    android:textSize="16sp" />
-            </LinearLayout>
-            <LinearLayout
-                android:id="@+id/item_swiftness3"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:clickable="true"
-                android:focusable="true"
-                android:gravity="center_vertical"
-                android:orientation="horizontal"
-                android:padding="8dp">
-
-                <ImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/potion_of_swiftness" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="12dp"
-                    android:text="신속 포션Ⅱ"
-                    android:textColor="#FFFFFF"
-                    android:textSize="16sp" />
-            </LinearLayout>
-
-        </LinearLayout>
     </FrameLayout>
+
+    </LinearLayout>
+
 
 
 

@@ -12,13 +12,19 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Mineproject">
         <activity
+            android:name=".piglin.piglinactivity"
+            android:exported="false" />
+        <activity
+            android:name=".piglin.activity_piglin"
+            android:exported="false" />
+        <activity
             android:name=".MonsterActivity4"
             android:exported="false" />
         <activity
             android:name=".ExpActivity3"
             android:exported="false" />
         <activity
-            android:name=".PotionActivity2"
+            android:name=".potion.PotionActivity2"
             android:exported="false" />
         <activity
             android:name=".EnchantingActivity1"

@@ -37,5 +37,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="몬스터" />
+        <Button
+            android:id="@+id/btn_piglin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="피글린" />
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

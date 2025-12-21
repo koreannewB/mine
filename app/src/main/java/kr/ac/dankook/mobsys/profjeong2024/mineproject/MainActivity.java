@@ -11,6 +11,9 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import kr.ac.dankook.mobsys.profjeong2024.mineproject.piglin.piglinactivity;
+import kr.ac.dankook.mobsys.profjeong2024.mineproject.potion.PotionActivity2;
+
 public class MainActivity extends AppCompatActivity {
 
     @Override
@@ -23,6 +26,7 @@ public class MainActivity extends AppCompatActivity {
         Button btnFeature2 = findViewById(R.id.btn_potion);
         Button btnFeature3 = findViewById(R.id.btn_exp);
         Button btnFeature4 = findViewById(R.id.btn_monster);
+        Button btnFeature5 = findViewById(R.id.btn_piglin);
 
         btnFeature1.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -56,7 +60,14 @@ public class MainActivity extends AppCompatActivity {
                 startActivity(intent);
             }
         });
-
+        btnFeature5.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                //레이아웃 이동하기
+                Intent intent = new Intent(MainActivity.this, piglinactivity.class);
+                startActivity(intent);
+            }
+        });
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
