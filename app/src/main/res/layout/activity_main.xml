@@ -27,10 +27,10 @@
             android:text="포션" />
 
         <Button
-            android:id="@+id/btn_exp"
+            android:id="@+id/btn_server"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="경험치" />
+            android:text="서버" />
 
         <Button
             android:id="@+id/btn_monster"

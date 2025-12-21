@@ -2,7 +2,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- 인터넷 권한 필수 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
+        android:usesCleartextTraffic="true"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -11,17 +15,21 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Mineproject">
+
+        <!-- Google Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyCUjgKC6sE1F0wOC43nZulrxF2N7dDv97g"/>
+
+        <!-- 액티비티 목록 -->
         <activity
             android:name=".piglin.piglinactivity"
-            android:exported="false" />
-        <activity
-            android:name=".piglin.activity_piglin"
             android:exported="false" />
         <activity
             android:name=".MonsterActivity4"
             android:exported="false" />
         <activity
-            android:name=".ExpActivity3"
+            android:name=".Server"
             android:exported="false" />
         <activity
             android:name=".potion.PotionActivity2"
@@ -34,10 +42,10 @@
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
     </application>
 
 </manifest>

@@ -24,7 +24,7 @@ public class MainActivity extends AppCompatActivity {
 
         Button btnFeature1 = findViewById(R.id.btn_Enchanting);
         Button btnFeature2 = findViewById(R.id.btn_potion);
-        Button btnFeature3 = findViewById(R.id.btn_exp);
+        Button btnFeature3 = findViewById(R.id.btn_server);
         Button btnFeature4 = findViewById(R.id.btn_monster);
         Button btnFeature5 = findViewById(R.id.btn_piglin);
 
@@ -48,7 +48,7 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 //레이아웃 이동하기
-                Intent intent = new Intent(MainActivity.this, ExpActivity3.class);
+                Intent intent = new Intent(MainActivity.this, Server.class);
                 startActivity(intent);
             }
         });
